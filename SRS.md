@@ -124,4 +124,138 @@ The project will allow readers to look for books by different authors and genres
     - A password hint should display: “Password should contain special characters.”
     - After entering a valid email, a verification message will be sent to the user’s email.
     - After account creation, the message “Your account has been created successfully!” will be displayed.
-...
+
+**Confirmation**:
+- Users should see visible input fields to enter credentials such as Email and Password.
+- When entering a password, display: “Password should contain special characters.”
+- After entering a valid email, send a verification message. Upon confirmation, display: “Thank you for verifying.”
+- After entering all necessary credentials, display: “Your account has been created successfully!”
+
+---
+
+### 2. Log In
+**As a User**,  
+I want to log in to my account  
+so that I can save my progress and manage my reading.
+
+**Confirmation**:
+- The login page should display input fields for email and password.
+- When entering login details, the system should authenticate the user’s identity. If successful, the user should be logged in; otherwise, display an error message.
+- Provide an option for users to reset their password if they forget it.
+
+---
+
+### 3. Add Books
+**As a User**,  
+I want to add books  
+so that I can start reading and manage my book list.
+
+**Confirmation**:
+- Users should be able to add books to their list from the available collection.
+
+---
+
+### 4. Track Progress
+**As a User**,  
+I want to track the progress of books I am currently reading  
+so that I can keep track and complete them.
+
+**Confirmation**:
+- Users should see the percentage of the book they have read.
+- Once the reading percentage reaches 100%, the book should be moved to the “Completed” section.
+
+---
+
+### 5. Completed Books
+**As a Reader**,  
+I want to make a list of books I have finished reading  
+so that I can track which books I’ve completed and start new ones.
+
+**Confirmation**:
+- When reading progress reaches 100%, the book should automatically be added to the "Completed Books" list.
+
+---
+
+### 6. Wishlist
+**As a Reader**,  
+I want to create a wishlist of books  
+so that I can remember which books I plan to read.
+
+**Confirmation**:
+- Each book should have an “Add to Wishlist” option, which allows users to add books they plan to read in the future.
+
+
+---
+
+### 7. Book Rating
+**As a User**,  
+I want to rate the books that I have read as a registered user of the website  
+so that I can provide feedback to others, help recommend good books, and assist others in choosing books.
+
+**Confirmation**:
+- Users must be logged in to submit a rating using their credentials.
+- The system should record the rating within the given rating interface.
+- After submitting the rating, display: “Your rating has been submitted successfully!”
+- If the user modifies their rating, display: “Your rating has been updated.”
+- The system should prevent any user from rating the same book twice, showing the message: “You already rated this book once!”
+
+---
+
+### 8. Book Review
+**As a User**,  
+I want to write and post reviews of the books I have read  
+so that I can share my thoughts and opinions with the reader's community.
+
+**Confirmation**:
+- After submitting a review, display: “Thanks for your review!”
+- If the user tries to edit or delete a review, display: “Your review has been updated” or “Your review has been removed.”
+- If a user tries to submit a review without logging in, display: “Please log in to submit a review.”
+- If the review exceeds the 1000-word limit, display: “Review too long.”
+
+---
+
+### 9. Category-wise Display of Books
+**As a User**,  
+I want to view books organized by specific categories  
+so that I can easily find books within genres or categories that interest me.
+
+**Confirmation**:
+- When a user selects a specific category, the system will display a list of books belonging to that category.
+- Categories may include Genre, Author, Publication Year, and Language.
+- Each book in the category listing must display key details, such as the Book Title, Author Name, and Cover Image.
+
+---
+
+### 10. Display Book Details
+**As a User**,  
+I want to view detailed information about a specific book  
+so that I can learn more about the book’s content, author, and other relevant information before deciding to read, purchase, or review it.
+
+**Confirmation**:
+- When the user selects a book from the book list or search results, the system will display a detailed view of the book.
+- The detailed view will include Book Title, Author(s), Genre(s), and Publication Date.
+
+---
+
+### 11. Book Sharing
+**As a User of the Book Vault website**,  
+I want to share my books with other users  
+so that I can help fellow readers discover new titles.
+
+**Confirmation**:
+- When the user selects a book from the book list or search results, the system will display a detailed view of the book.
+- There will be a share option where users can share books with other users by clicking on their enrolled user ID.
+
+---
+
+### 12. User Profile
+**As a User of the Book Vault website**,  
+I want to create and manage my profile  
+so that I can showcase my book collection, share reading preferences, and connect with other readers.
+
+**Confirmation**:
+- Users can easily edit their profile information.
+- Profiles can be set to public, private, or viewable only by connections, offering flexibility in user engagement with the community.
+- Users can list their favorite genres and authors on their profile.
+
+---
