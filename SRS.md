@@ -16,17 +16,20 @@
 
 ## Contents
 1. [Introduction](#introduction)
+
     1.1 [Purpose](#purpose)  
     1.2 [Intended Audience](#intended-audience)  
     1.3 [Intended Use](#intended-use)  
     1.4 [Product Scope](#product-scope)
 2. [Overall Description](#overall-description)
+
     2.1 [User Classes and Characteristics](#user-classes-and-characteristics)  
     2.2 [User Needs](#user-needs)  
     2.3 [Operating Environment](#operating-environment)  
     2.4 [Constraints](#constraints)  
     2.5 [Assumptions](#assumptions)
 3. [Requirements](#requirements)
+
     3.1 [Functional Requirements](#functional-requirements)  
     3.2 [Non-Functional Requirements](#non-functional-requirements)
 4. [Glossary](#glossary)
