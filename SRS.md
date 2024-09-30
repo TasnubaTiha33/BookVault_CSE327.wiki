@@ -259,3 +259,39 @@ so that I can showcase my book collection, share reading preferences, and connec
 - Users can list their favorite genres and authors on their profile.
 
 ---
+
+## 3.2 Non-Functional Requirements
+
+### Performance Requirements:
+- The website should load and work with all functionalities within **3 seconds**.
+- The system must be able to handle a large number of concurrent users efficiently.
+- The error rate of the functions should be minimized to ensure smooth operation.
+- The website should be **optimized** for performance to provide a seamless user experience.
+
+---
+
+### Security Requirements:
+- The **database** must be secured and encrypted to protect user data.
+- **User sessions** must be secured to prevent unauthorized access.
+- Users' **personal information** must be protected and comply with data privacy standards.
+
+---
+
+### Error Handling:
+- The system should handle errors that could lead to **data loss** or **leakage** of users’ sensitive information.
+- Incorrect input from the user, such as a wrong password, must be handled gracefully with appropriate error messages.
+
+---
+
+### Safety Requirements:
+- The system must ensure the **safety** of users' data and interactions.
+- The website should facilitate successful and secure communication between the user and the system to ensure data integrity.
+
+---
+
+## Chapter 4: Glossary
+
+**SRS**:  
+A **Software Requirements Specification (SRS)** describes a software system to be developed. The SRS outlines the system’s **functional** and **non-functional** requirements, serving as a blueprint for the entire development process.
+
+The SRS acts as a communication tool, bridging the gap between **developers**, **clients**, **managers**, and everyone else involved in the project. It ensures that all stakeholders have a clear understanding of the system’s scope, purpose, and expected behavior.
