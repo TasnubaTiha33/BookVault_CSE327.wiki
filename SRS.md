@@ -1,4 +1,4 @@
-# Software Requirements Specification
+[SRS Pdf](file:///C:/Users/ASUS/Downloads/CSE327_8_Group2_SRS.pdf)# Software Requirements Specification
 ## Book Vault: A Digital Library
 
 ### Prepared by:
