@@ -1,5 +1,5 @@
 # Software Requirements Specification
-## Book Reading Management System
+## Book Vault: A Digital Library
 
 ### Prepared by:
 - **Tasnuba Islam** (2012848042)
