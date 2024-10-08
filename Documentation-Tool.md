@@ -36,8 +36,10 @@ If you are a Visual Studio Code user, you can access your project directory via 
 
 ---
 
-## Upon clicking on Source, you can view the Source Code. In our case, **Book Vault**
+## Upon clicking on Source, you can view the Source Code. In our case, **Book_Vault**
 
 ![Screenshot 2024-10-07 225929](https://github.com/user-attachments/assets/2b62dbba-4bf1-40b8-9588-aae47ab4f9da)
 
 ---
+
+# Thank you for watching!!
