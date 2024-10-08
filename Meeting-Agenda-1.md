@@ -1,4 +1,4 @@
-# Project Planning and Guidelines
+## Project Planning and Guidelines
 
 # Date: 25 September 2024  
 # Time: 10 PM  
