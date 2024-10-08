@@ -1,8 +1,8 @@
 # Project Planning and Guidelines
 
 ## Date: 25 September 2024  
-**Time**: 10 PM  
-**Location**: Google Meet
+## **Time**: 10 PM  
+## **Location**: Google Meet
 
 ### Reminder:
 1. We will work on a project for **6-8 weeks**.
