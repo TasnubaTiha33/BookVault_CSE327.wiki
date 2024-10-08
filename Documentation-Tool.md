@@ -14,8 +14,6 @@ Follow the steps shown in the YouTube video below:
 
 ## Sphinx installation via Windows Terminal
 
-## Snapshot of Sphinx Installation
-
 Here is a snapshot of my Windows terminal showing the installation of Sphinx:
 
 ![Screenshot 2024-10-07 202658](https://github.com/user-attachments/assets/1d9f21fa-ae28-48cd-9bc7-cf86e79d3536)
