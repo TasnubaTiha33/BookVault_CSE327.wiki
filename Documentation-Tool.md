@@ -1,6 +1,6 @@
 # Sphinx Installation Process
 
-As we will be doing the entire project using Python language and frameworks of Python, we found out **Sphinx** is the most convenient tool for us to do our documentation throughout the whole project.
+As we will be doing the entire project using Python language and different frameworks of Python, we found out **Sphinx** is the most convenient tool for us to do our documentation throughout the whole project.
 
 ---
 
