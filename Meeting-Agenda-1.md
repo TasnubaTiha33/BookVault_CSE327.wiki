@@ -2,9 +2,10 @@
 
 ---
 
-# Date: 25 September 2024  
-# Time: 10 PM  
-# Location: Google Meet
+### Date: 25 September 2024  
+### Time: 10 PM  
+### Location: Google Meet
+
 ---
 
 ### Reminder:
