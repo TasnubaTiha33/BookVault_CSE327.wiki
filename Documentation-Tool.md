@@ -18,3 +18,8 @@ Here is a snapshot of my Windows terminal showing the installation of Sphinx:
 
 ![Screenshot 2024-10-07 202658](https://github.com/user-attachments/assets/1d9f21fa-ae28-48cd-9bc7-cf86e79d3536)
 
+---
+If you are a Visual Studio Code user, you can access your project directory via VS Code terminal and build documentation this way:
+![Screenshot 2024-10-07 225706](https://github.com/user-attachments/assets/4f8fa0a2-f569-4038-8c3d-1622dc281015)
+
+
