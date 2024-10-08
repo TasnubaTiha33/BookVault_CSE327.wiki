@@ -28,18 +28,13 @@ sphinx-quickstart docs
 
 ## Step 3: Follow the Prompts
 
-After running the `sphinx-quickstart` command, you will be prompted with several questions to configure your Sphinx documentation project. Here are the key prompts:
+After running the `sphinx-quickstart` command, you will be prompted with several questions to set up your Sphinx project. Here's a summary of the main prompts:
 
 1. **Project name:** Enter the name of your project.
-2. **Author name:** Provide the name(s) of the author(s).
-3. **Project version:** Specify your project’s version (e.g., 1.0.0).
-4. **Separate source and build directories:** Choose whether to separate source and build directories (you can answer `yes` or `no`).
-5. **Autodoc extension:** Enable this if you wish to automatically generate documentation from your code’s docstrings.
+2. **Author name:** Provide the name of the author(s).
+3. **Project version:** Specify your project's version (e.g., 1.0.0).
+4. **Separate source and build directories:** Choose `yes` or `no` depending on whether you want separate directories for the source and build files.
+5. **Autodoc extension:** Select `yes` if you want to generate documentation automatically from your Python docstrings.
 
-Answer each question based on your project’s needs. Once completed, Sphinx will generate configuration files and folder structures in your `docs` directory, making it ready for your documentation project.
-
----
-
-That's it for Step 3! You're now ready to customize your documentation with Sphinx.
-
+After answering these prompts, Sphinx will generate the necessary configuration files and directory structure for your documentation in the `docs` folder.
 
