@@ -4,7 +4,7 @@ As we will be doing the entire project using Python language and frameworks of P
 
 ---
 
-## Installation Process:
+## Installation and using Sphinx as a Beginner:
 
 Follow the steps shown in the YouTube video below:
 
