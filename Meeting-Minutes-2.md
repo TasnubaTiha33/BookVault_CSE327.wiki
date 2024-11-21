@@ -21,6 +21,8 @@
 
 | **Action**                  | **Allocated Team Member(s)** | **Deadline**   |
 |-----------------------------|-----------------------------|----------------|
+| Meeting Minutes 2           | FAA                         | 22/11/2024     |
+| Meeting Agenda 2            | MJ                          | 22/11/2024     |
 | Home page design            | TSI                         | 22/11/2024     |
 | Sign up                     | TSI                         | 22/11/2024     |
 | Login                       | FAA                         | 22/11/2024     |
