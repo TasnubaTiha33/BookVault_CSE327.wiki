@@ -1,5 +1,3 @@
-# Meeting Minutes 2
-
 - **Date/Location**: 20 November 2024, Google Meet  
 - **Attendees**: Tasnuba Islam (TSI), Fiaz Al Abid (FAA), Miftahul Jannat (MJ), Md Sayedul Karim Sikder (SKS)  
 - **Start Time**: 10:00 PM  
