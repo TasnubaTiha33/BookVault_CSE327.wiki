@@ -28,7 +28,7 @@ In this implementation, the model is very simple, containing only one piece of d
 
 ---
 
-## **How the Model Fits in MVC**
+# How the Model Fits in MVC
 
 - **Model**: The `HomeModel` class is responsible for storing and providing the message to be displayed on the **Home Page**.
 - **View**: The view (HTML template) will use this data (the message) to render the home page to the user.
