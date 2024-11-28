@@ -53,7 +53,7 @@ The **HomeView** is part of the **View** in the **MVC (Model-View-Controller)** 
 
 ## **Code Explanation**
 
-### HomeView HTML Template
+### HomeView Template
 
 Below is a screenshot of the `home_view` template:
 
