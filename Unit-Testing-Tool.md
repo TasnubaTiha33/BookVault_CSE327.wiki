@@ -2,7 +2,7 @@
 
 ## Introduction to Pytest
 
-We will use Pytest as an unit testing tool for our project. Pytest is a popular testing framework for Python that allows us to write simple as well as scalable test cases for your applications. It supports unit tests, integration tests, and functional tests, and has built-in support for fixtures, test discovery, and assertions. Pytest is known for its simplicity, scalability, and powerful features like parameterization, custom plugins, and rich output.
+We will use Pytest as an unit testing tool for our project. Pytest is a popular testing framework for Python that allows us to write simple as well as scalable test cases for our applications. It supports unit tests, integration tests, and functional tests, and has built-in support for fixtures, test discovery, and assertions. Pytest is known for its simplicity, scalability, and powerful features like parameterization, custom plugins, and rich output.
 
 When we write tests using Pytest, we typically create test functions prefixed with `test_`. Pytest will automatically identify these test functions, run them, and provide a detailed output with the results, including any errors or failed tests. 
 
