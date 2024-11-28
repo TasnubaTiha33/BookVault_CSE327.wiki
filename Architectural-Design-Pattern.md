@@ -3,7 +3,7 @@
 In our **BookVault Library Management System**, we implemented the **MVC (Model-View-Controller)** architectural design pattern. This pattern helps organize the application by separating the logic for data, UI, and user interaction, making the system more modular, maintainable, and scalable.
 
 ### How It Works:
-- **Model**: Holds the data and business logic. In the `HomeModel` class, you define and manage the message data.
+- **Model**: Holds the data and business logic. In the `home_model.py` class, you define and manage the message data.
 - **View**: Displays the data to the user. The `home_view.py` file contains the logic to render a template (`home.html`) and pass the data from the model to it.
 - **Controller**: Acts as the intermediary between the model and the view. The `home_controller.py` file defines the route for the home page and fetches the message data from the model, then passes it to the view for rendering.
 
