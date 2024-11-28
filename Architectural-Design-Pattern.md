@@ -6,7 +6,7 @@ In our **BookVault Library Management System**, we implemented the **MVC (Model-
 - **Model**: Holds the data and business logic. In the `home_model.py` class, you define and manage the message data.
 - **View**: Displays the data to the user. The `home_view.py` file contains the logic to render a template (`home.html`) and pass the data from the model to it.
 - **Controller**: Acts as the intermediary between the model and the view. The `home_controller.py` file defines the route for the home page and fetches the message data from the model, then passes it to the view for rendering.
-
+![B05034_10_01](https://github.com/user-attachments/assets/3c0b3483-3045-4e73-b098-34d884bc6a6e)
 
 # HomeModel - Model for Home Page in BookVault
 
