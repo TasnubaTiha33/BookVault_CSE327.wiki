@@ -64,5 +64,5 @@ Below is a screenshot of the `home_view` template:
 ---
 ![Screenshot 2024-11-28 213828](https://github.com/user-attachments/assets/d088e7e4-8375-4e71-810e-4e6b1fa70536)
 
-# This is the output of the home page when the MVC design pattern is applied.
+## This is the output of the home page when the MVC design pattern is applied.
 
