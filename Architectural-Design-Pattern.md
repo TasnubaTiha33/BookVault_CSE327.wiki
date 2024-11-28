@@ -59,8 +59,6 @@ Below is a screenshot of the `home_view` template:
 
 ![Screenshot 2024-11-28 210308](https://github.com/user-attachments/assets/c54d645a-0dbc-49ad-b59a-b95e850b8eef)
 
-It is responsible for rendering the home page template and displaying dynamic content, such as the welcome message. The view interacts with the Model to get data and inject it into the HTML template.
-
 - The render_template('home.html', message=message) line loads the home.html template and passes the message variable to it. The template then displays this message on the web page.
 
 ---
