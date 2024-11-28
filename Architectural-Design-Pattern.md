@@ -12,7 +12,7 @@ The **HomeModel** is part of the **Model** in the **MVC (Model-View-Controller)*
 
 Below is a screenshot of the `HomeModel` code.
 
-![HomeModel Code](![Screenshot 2024-11-28 205908](https://github.com/user-attachments/assets/6fa57f11-a4c6-42b1-a337-d203aa1370e8))
+(![Screenshot 2024-11-28 205908](https://github.com/user-attachments/assets/6fa57f11-a4c6-42b1-a337-d203aa1370e8))
 
 - **`__init__` Method**: This is the constructor for the **HomeModel** class. It initializes the `message` attribute with a string "Welcome to the Home Page!".
 - **`get_message` Method**: This method returns the `message` data. In a real application, this could be data fetched from a database or an external source.
@@ -35,7 +35,7 @@ This class could be extended in the future to interact with a database, load dyn
 
 Here is a screenshot of how this **HomeModel** might be used in the **Controller**.
 
-![HomeController Code](![Screenshot 2024-11-28 210054](https://github.com/user-attachments/assets/deabac58-6660-4a29-b0bc-fa1b913fdc21))
+(![Screenshot 2024-11-28 210054](https://github.com/user-attachments/assets/deabac58-6660-4a29-b0bc-fa1b913fdc21))
 
 In this code, the `home` controller fetches the `message` from the `HomeModel` by calling the `get_message` method, and then passes the message to the view template (`home.html`) to be rendered.
 
