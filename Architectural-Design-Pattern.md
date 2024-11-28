@@ -37,7 +37,7 @@ This class could be extended in the future to interact with a database, load dyn
 
 ---
 
-## **Usage in the Controller**
+# Usage in the Controller
 
 Here is a screenshot of how this **HomeModel** might be used in the **Controller**.
 
