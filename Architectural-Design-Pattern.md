@@ -35,15 +35,9 @@ This class could be extended in the future to interact with a database, load dyn
 
 Here is a screenshot of how this **HomeModel** might be used in the **Controller**.
 
-![HomeController Code](assets/home_controller_code.png)
+![HomeController Code](![Screenshot 2024-11-28 210054](https://github.com/user-attachments/assets/deabac58-6660-4a29-b0bc-fa1b913fdc21))
 
 In this code, the `home` controller fetches the `message` from the `HomeModel` by calling the `get_message` method, and then passes the message to the view template (`home.html`) to be rendered.
 
 ---
 
-## **How to Add Code Screenshots in Markdown**
-
-To add your code screenshots in Markdown:
-
-```markdown
-![alt text](image_path)
