@@ -12,3 +12,7 @@ When we write tests using Pytest, we typically create test functions prefixed wi
 - **Fixtures**: We can set up common resources for our tests using fixtures, which are automatically passed to test functions.
 - **Test Discovery**: Pytest automatically discovers tests based on their names and execution context.
 - **Plugins**: Pytest has an extensible plugin system that allows us to extend its functionality with third-party plugins.
+
+## Code Snippets
+![Screenshot 2024-11-28 230018](https://github.com/user-attachments/assets/f27c46bd-bdd3-438c-b4bf-beaa9e7698e3)
+Here we tested our `home_view` function
