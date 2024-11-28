@@ -26,7 +26,7 @@ Here we tested our `home_controller` function.
 
 ![Screenshot 2024-11-28 225909](https://github.com/user-attachments/assets/03df6d82-8023-4b81-b4d8-5f46a4f99500)
 ---
-As we can see, `test_home_view.py` failed and rest of two passed.
+### As we can see, `test_home_view.py` failed and rest of two passed.
 
 ---
 Thats how `Pytest` works!
