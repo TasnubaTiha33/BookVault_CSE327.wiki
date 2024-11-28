@@ -56,4 +56,7 @@ Below is a screenshot of the `home.html` template, which serves as the **View** 
 - **`{{ message }}`**: This placeholder is used to dynamically insert the message that is passed from the **HomeController**. The **Controller** fetches the message from the **HomeModel** and passes it to the view for rendering.
 - **HTML Structure**: The structure contains a simple `div` that displays the message on the home page.
 - **Jinja2**: The `{{ message }}` is rendered using **Jinja2** templating, which Flask uses by default for rendering dynamic content.
+---
+![Screenshot 2024-11-28 213828](https://github.com/user-attachments/assets/d088e7e4-8375-4e71-810e-4e6b1fa70536)
+This is the output of the home page when the MVC design pattern is applied.
 
