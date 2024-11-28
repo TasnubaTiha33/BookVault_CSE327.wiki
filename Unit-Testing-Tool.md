@@ -15,13 +15,13 @@ When we write tests using Pytest, we typically create test functions prefixed wi
 
 ## Code Snippets
 ![Screenshot 2024-11-28 230018](https://github.com/user-attachments/assets/f27c46bd-bdd3-438c-b4bf-beaa9e7698e3)
-Here we tested our `home_view` function.
+## Here we tested our `home_view` function.
 ---
 ![Screenshot 2024-11-28 230524](https://github.com/user-attachments/assets/26bdaed1-1433-40ad-91ea-5214a111e497)
-Here we tested our `home_model` function.
+## Here we tested our `home_model` function.
 ---
 ![Screenshot 2024-11-28 230557](https://github.com/user-attachments/assets/3bdaba49-2cae-4c94-b849-e9e617626cd4)
-Here we tested our `home_controller` function.
+## Here we tested our `home_controller` function.
 ---
 
 ![Screenshot 2024-11-28 225909](https://github.com/user-attachments/assets/03df6d82-8023-4b81-b4d8-5f46a4f99500)
@@ -29,4 +29,4 @@ Here we tested our `home_controller` function.
 ### As we can see, `test_home_view.py` failed and rest of two passed.
 
 ---
-Thats how `Pytest` works!
+## Thats how `Pytest` works!
