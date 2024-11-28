@@ -50,7 +50,8 @@ The **HomeView** is part of the **View** in the **MVC (Model-View-Controller)** 
 
 Below is a screenshot of the `home.html` template, which serves as the **View** in our MVC architecture:
 
-![Description of the image]("C:\Users\ASUS\OneDrive\Pictures\Screenshots\Screenshot 2024-11-28 210308.png")
+![Screenshot 2024-11-28 210308](https://github.com/user-attachments/assets/c54d645a-0dbc-49ad-b59a-b95e850b8eef)
+
 
 - **`{{ message }}`**: This placeholder is used to dynamically insert the message that is passed from the **HomeController**. The **Controller** fetches the message from the **HomeModel** and passes it to the view for rendering.
 - **HTML Structure**: The structure contains a simple `div` that displays the message on the home page.
