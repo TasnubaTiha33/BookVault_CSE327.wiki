@@ -45,19 +45,3 @@ Users can share books with others through the platform. If sharing functionality
 
 ---
 
-## 3. Installation and Setup
-
-Follow the steps below to set up **Book Vault** on your local machine:
-
-### Prerequisites:
-- Python 3.x
-- MySQL (or any SQL-compatible database)
-- Virtual environment (recommended)
-
-### Steps to Install:
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/TasnubaTiha33/book-vault.git
-   cd book-vault
-
