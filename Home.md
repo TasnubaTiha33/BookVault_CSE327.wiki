@@ -1,8 +1,5 @@
 # Book Vault Wiki
 
-![Library](https://github.com/user-attachments/assets/58e66a51-31c3-4b28-923f-f0c0ae3fa734)
-
-
 ## 1. Overview
 
 Welcome to **Book Vault**! Book Vault is an online platform that allows users to **read books**, **add books** to their collection, **track their reading progress**, **rate and review books**, and **share books** with others. Whether you're an avid reader or someone who enjoys discovering new books, Book Vault is designed to enhance your reading experience and help you keep track of your literary journey.
@@ -31,4 +28,6 @@ After reading a book, users can leave a review and rate the book on a scale of 1
 Users can share books with others through the platform. If sharing functionality is available, users can invite others to join the app or recommend books they have read.
 
 ---
+![Library](https://github.com/user-attachments/assets/58e66a51-31c3-4b28-923f-f0c0ae3fa734)
 
+## Thank you for visiting us!!
