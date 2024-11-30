@@ -28,6 +28,6 @@ After reading a book, users can leave a review and rate the book on a scale of 1
 Users can share books with others through the platform. If sharing functionality is available, users can invite others to join the app or recommend books they have read.
 
 ---
-![Library](https://github.com/user-attachments/assets/58e66a51-31c3-4b28-923f-f0c0ae3fa734)
+![thumb-1920-26102](https://github.com/user-attachments/assets/029ec4a2-909a-49c1-b948-79cd5af4a644)
 
 ## Thank you for visiting us!!
