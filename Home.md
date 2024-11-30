@@ -1,7 +1,6 @@
 # Book Vault Wiki
 
 ## 1. Overview
-
 Welcome to **Book Vault**! Book Vault is an online platform that allows users to **read books**, **add books** to their collection, **track their reading progress**, **rate and review books**, and **share books** with others. Whether you're an avid reader or someone who enjoys discovering new books, Book Vault is designed to enhance your reading experience and help you keep track of your literary journey.
 ---
 
